@@ -1,0 +1,5 @@
+yt-dlp>=2024.8.6
+opencv-python==4.9.0.80
+numpy==1.26.4
+imageio-ffmpeg>=0.4.9
+pyinstaller>=6.6.0

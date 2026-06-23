@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.Python
+
+# PyInstaller build outputs
+build/
+dist/
+*.spec
+*.manifest
+
+# Free AI model (auto-downloaded on first run, bundled at build time)
+starry_night.t7
+
+# Runtime / generated files
+downloaded_*.mp4
+*.silent.mp4
+final_blended_video.mp4
+final_music.mp4
+usage_report.json
+build.log
+icon_preview.png
+
+# Common video/audio test files (do not commit large media)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+*.log
